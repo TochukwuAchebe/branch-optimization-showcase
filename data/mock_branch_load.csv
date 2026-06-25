@@ -1,0 +1,5 @@
+branch_id,branch_name,region,is_open,services,current_queue,staff_count,avg_handle_minutes,travel_minutes
+br_001,Central Demo Branch,Central,true,account_opening;cash;support,18,6,8,12
+br_002,North Demo Branch,North,true,cash;support,9,4,7,18
+br_003,East Demo Branch,East,true,account_opening;support,6,3,10,15
+br_004,West Demo Branch,West,false,cash;support,3,2,8,11

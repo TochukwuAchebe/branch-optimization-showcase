@@ -1,0 +1,23 @@
+openapi: 3.1.0
+info:
+  title: Branch Optimization Showcase API
+  version: 0.1.0
+paths:
+  /branches:
+    get:
+      summary: List branches and service availability
+      responses:
+        "200":
+          description: Branch list
+  /recommendations:
+    post:
+      summary: Recommend best branch for service request
+      responses:
+        "200":
+          description: Ranked branch recommendations
+  /dashboard/branch-load:
+    get:
+      summary: Get operational load dashboard data
+      responses:
+        "200":
+          description: Branch load metrics
