@@ -2,9 +2,15 @@
 
 Status: public sanitized showcase.
 
+Last updated: 11 August 2026.
+
 > Public sanitized showcase version based on real product experience.
 
 This repository demonstrates a sanitized branch and queue optimization product. It is designed for operations teams that need wait-time prediction, queue optimization, travel-time estimation, branch load balancing, customer routing, and operational dashboards.
+
+## Latest Related Evidence
+
+Current platform work continues the same product-engineering pattern: translate operational signals into explainable decisions, expose evidence and confidence, and preserve auditable boundaries around automated actions. BuildAI's run outcomes and evaluation gates are the AI-platform counterpart to this operational decisioning example.
 
 ## What This Shows
 
